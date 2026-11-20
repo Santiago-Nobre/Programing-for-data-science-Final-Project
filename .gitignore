@@ -1,0 +1,3 @@
+# Web scraping run files (not part of the project)
+scraping_log.txt
+datasets/artist_locations_partial.csv
