@@ -1,3 +1,8 @@
 # Web scraping run files (not part of the project)
 scraping_log.txt
 datasets/artist_locations_partial.csv
+
+# Course material and personal notes (not part of the project)
+P11 -Web Scraping_solved.ipynb
+Webscraping_Timeline.html
+Webscraping_Timeline.pdf
